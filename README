@@ -1,0 +1,40 @@
+<div align="center">
+
+# 🚀 Passarelli Builds
+### Estruturas, Bots & Design Profissional para Discord
+
+[![Discord](https://shields.io)](https://discord.gg)
+[![Status](https://shields.io)]()
+[![HTML5](https://shields.io)]()
+[![CSS3](https://shields.io)]()
+[![JavaScript](https://shields.io)]()
+
+<p align="center">
+  Landing page oficial da <strong>Passarelli Builds</strong> — estúdio especializado em criar, organizar e automatizar comunidades no Discord sob medida para streamers, lojas e clãs.
+</p>
+
+</div>
+
+---
+
+## ✨ Sobre o Projeto
+
+Este site foi desenvolvido para apresentar os serviços, modelos estruturais e o ecossistema de automação da **Passarelli Builds**, operando atualmente no formato de **parceria por divulgação** (custo zero em dinheiro).
+
+### 🎯 Principais Funcionalidades do Site
+* **Design Dark Neon Responsivo:** Interface moderna inspirada no tema escuro do Discord, adaptada para computador e dispositivos móveis.
+* **Contadores Animados:** Exibição dinâmica da quantidade de bots disponíveis no catálogo e métricas do serviço.
+* **Vitrine Interativa de Modelos:** Abas dinâmicas para visualizar a árvore de canais de servidores para **Streamers**, **Lojas Digitais** e **Clãs/Jogos**.
+* **Destaque ao Bot Nina:** Apresentação dos módulos exclusivos do nosso sistema próprio (Painel `/config`, Anti-Nuke, Tickets e TempVoice).
+* **Acesso Rápido:** Botão de cópia automática do convite do servidor central com feedback visual.
+
+---
+
+## 📁 Estrutura de Arquivos
+
+```text
+passarelli-builds/
+├── index.html      # Estrutura principal da landing page
+├── style.css       # Estilização dark neon, responsividade e animações
+├── script.js       # Lógica das abas de modelos, contadores e cópia de convite
+└── README.md       # Documentação do projeto
