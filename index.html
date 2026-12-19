@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passarelli Builds | Criação Profissional de Servidores Discord</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">PASSARELLI BUILDS</div>
+            <ul class="nav-links">
+                <li><a href="#diferenciais">Diferenciais</a></li>
+                <li><a href="#nina">Bot Nina</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#parceria">Como Funciona</a></li>
+            </ul>
+            <a href="https://discord.gg/cA3fg63cNP" target="_blank" class="btn btn-primary">Entrar no Discord</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="badge">✨ Parcerias Abertas • Custo Zero em Dinheiro</div>
+        <h1>Transforme sua comunidade com um <span>Servidor Profissional</span></h1>
+        <p>Criamos, organizamos e automatizamos servidores no Discord sob medida para streamers, lojas e clãs — em troca de divulgação.</p>
+        <div class="hero-buttons">
+            <a href="https://discord.gg" target="_blank" class="btn btn-primary">Solicitar Meu Servidor</a>
+            <button onclick="copiarConvite()" id="btn-copy" class="btn btn-outline">Copiar Convite Discord</button>
+        </div>
+
+        <!-- Barra de Estatísticas / Contador -->
+        <div class="stats-bar">
+            <div class="stat-item">
+                <!-- MUDE O NÚMERO EM data-target ABAIXO PARA A QUANTIDADE REAL DO SEU CATÁLOGO -->
+                <span class="stat-number" data-target="27" data-prefix="+">0</span>
+                <span class="stat-label">Bots no Catálogo</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="100" data-suffix="%">0</span>
+                <span class="stat-label">Personalizável</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="0" data-prefix="R$ ">0</span>
+                <span class="stat-label">Custo Financeiro</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais">
+        <div class="section-title">
+            <h2>Por que escolher a Passarelli Builds?</h2>
+            <p>Qualidade de agência para você focar apenas no seu conteúdo e público.</p>
+        </div>
+        <div class="grid-4">
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Alta Performance</h3>
+                <p>Canais e categorias organizados de forma intuitiva para seus membros encontrarem tudo rápido.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h3>Segurança Garantida</h3>
+                <p>Hierarquia de cargos e permissões blindadas contra invasões, raids e spam.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>Estética Personalizada</h3>
+                <p>Identidade visual combinando com suas cores, separadores limpos e embeds exclusivas.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🤖</div>
+                <h3>Automação Completa</h3>
+                <p>Entregamos todos os bots configurados e prontos para uso desde o primeiro minuto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destaque Bot Nina -->
+    <section id="nina">
+        <div class="nina-box">
+            <div>
+                <div class="badge">Sistema Exclusivo</div>
+                <h2>Equipado com o Bot Nina</h2>
+                <p class="nina-desc">Além de configurarmos os bots públicos de sua preferência, oferecemos nosso sistema próprio 100% integrado e fácil de gerenciar.</p>
+                <ul class="nina-features">
+                    <li>🟢 <strong>Painel /config Visual:</strong> Gerencie tudo por menus interativos.</li>
+                    <li>🟢 <strong>Proteção Avançada:</strong> Anti-Nuke, Honeypot e Lockdown automático.</li>
+                    <li>🟢 <strong>Tickets & Suporte:</strong> Atendimento organizado para seus membros.</li>
+                    <li>🟢 <strong>TempVoice:</strong> Criação dinâmica de calls privadas sob demanda.</li>
+                </ul>
+            </div>
+            <div class="nina-preview">
+                <div class="nina-preview-header">
+                    <span>⚙️ Painel de Controle • Nina</span>
+                    <span class="status-tag">ONLINE</span>
+                </div>
+                <p class="nina-preview-subtitle">Módulos ativos na entrega padrão:</p>
+                <div class="nina-modules">
+                    🟢 Sistema de Boas-Vindas & Auto-Role<br>
+                    🟢 Central de Tickets & Atendimento<br>
+                    🟢 Proteção Anti-Nuke & Logs<br>
+                    🟢 Canais de Voz Temporários (TempVoice)<br>
+                    🟢 Containers & Embeds Personalizadas
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modelos Interativos -->
+    <section id="modelos">
+        <div class="section-title">
+            <h2>Estruturas Sob Medida</h2>
+            <p>Clique nos nichos abaixo para visualizar um exemplo de organização:</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="mudarTab('streamer', this)">🎥 Streamer & Comunidade</button>
+            <button class="tab-btn" onclick="mudarTab('loja', this)">🛒 Loja & Serviços</button>
+            <button class="tab-btn" onclick="mudarTab('jogos', this)">🎮 Clãs & Jogos</button>
+        </div>
+
+        <div id="streamer" class="model-display active">
+            <h3>Modelo Comunidade & Criadores de Conteúdo</h3>
+            <p class="model-desc">Ideal para Twitch, Kick, YouTube e TikTok reunirem inscritos e notificarem lives.</p>
+            <div class="channel-list">
+                <strong>📌 │ INFORMAÇÕES</strong><br>
+                ┌ 👋・boas-vindas<br>
+                ├ 📜・regras<br>
+                ├ 🔴・ao-vivo (Notificações automáticas)<br>
+                └ 👑・passarelli-builds<br><br>
+                <strong>💬 │ COMUNIDADE</strong><br>
+                ┌ 💭・chat-geral<br>
+                ├ 🖼️・mídia-e-clipes<br>
+                └ 🤖・comandos<br><br>
+                <strong>🔊 │ CANAIS DE VOZ</strong><br>
+                └ ➕・Criar Call Privada (TempVoice)
+            </div>
+        </div>
+
+        <div id="loja" class="model-display">
+            <h3>Modelo Loja Virtual & Serviços Digitais</h3>
+            <p class="model-desc">Focado em designers, editores e vendas digitais com carrinho por ticket e avaliações.</p>
+            <div class="channel-list">
+                <strong>📌 │ CENTRAL DA LOJA</strong><br>
+                ┌ 📜・termos-e-garantia<br>
+                ├ ⭐・avaliações-clientes<br>
+                └ 👑・passarelli-builds<br><br>
+                <strong>🛒 │ VITRINE DE PRODUTOS</strong><br>
+                ┌ 🎨・pacotes-completos<br>
+                └ ⚡・serviços-avulsos<br><br>
+                <strong>📩 │ ATENDIMENTO</strong><br>
+                └ 🛒・abrir-carrinho (Sistema de Tickets)
+            </div>
+        </div>
+
+        <div id="jogos" class="model-display">
+            <h3>Modelo Jogos, Clãs & Guildas</h3>
+            <p class="model-desc">Estrutura tática para Valorant, GTA RP, Minecraft, Free Fire e equipes competitivas.</p>
+            <div class="channel-list">
+                <strong>📌 │ QUARTEL GENERAL</strong><br>
+                ┌ 📜・código-de-conduta<br>
+                ├ 📝・recrutamento<br>
+                └ 👑・passarelli-builds<br><br>
+                <strong>🎮 │ ÁREA DOS JOGADORES</strong><br>
+                ┌ 💬・resenha-geral<br>
+                └ 🔎・procurar-duo-squad<br><br>
+                <strong>🔊 │ CALLS DE JOGO</strong><br>
+                └ 🎮・Squad 01 (5/5) | 🎮・Squad 02 (5/5)
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona a Parceria -->
+    <section id="parceria">
+        <div class="section-title">
+            <h2>Como funciona a parceria?</h2>
+            <p>Processo simples, transparente e seguro em 3 passos.</p>
+        </div>
+        <div class="steps">
+            <div class="card">
+                <span class="step-num">1</span>
+                <h3>Abra seu Ticket</h3>
+                <p>Entre na nossa central do Discord, preencha o briefing rápido com suas cores, canais e preferências.</p>
+            </div>
+            <div class="card">
+                <span class="step-num">2</span>
+                <h3>Construção & Testes</h3>
+                <p>Montamos toda a estrutura e configuramos os bots em nosso ambiente de desenvolvimento para você aprovar.</p>
+            </div>
+            <div class="card">
+                <span class="step-num">3</span>
+                <h3>Divulgação & Entrega</h3>
+                <p>Após a divulgação combinada (live, post ou menção), transferimos a posse total do servidor para você.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section>
+        <div class="cta-section">
+            <h2>Pronto para elevar o nível do seu servidor?</h2>
+            <p>Entre agora na central da Passarelli Builds, confira nosso catálogo completo e solicite seu projeto gratuito.</p>
+            <a href="https://discord.gg/cA3fg63cNP" target="_blank" class="btn btn-primary">Acessar Central Oficial</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 <strong>Passarelli Builds</strong> • Estruturas, Bots & Design para Discord.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
